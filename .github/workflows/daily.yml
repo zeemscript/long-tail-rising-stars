@@ -1,0 +1,52 @@
+name: Daily report
+
+# Collects new pump.fun graduations from the CoinGecko API, refreshes the last 9 days,
+# publishes today's edition, stamps it on Solana devnet, and commits the data.
+# The push triggers a redeploy of the site.
+on:
+  schedule:
+    - cron: "17 6 * * *" # every day at 06:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-report
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Raw per-token data is large and regenerated, so it is cached rather than committed.
+      - uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+
+      - name: Run the daily pipeline
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          SOLANA_SECRET_KEY: ${{ secrets.SOLANA_SECRET_KEY }}
+          NODE_NO_WARNINGS: "1"
+        run: npm run daily
+
+      - name: Commit today's edition
+        run: |
+          git config user.name "rising-stars-bot"
+          git config user.email "rising-stars-bot@users.noreply.github.com"
+          git add data/cohort.json public/data
+          git diff --cached --quiet || git commit -m "Daily edition $(date -u +%Y-%m-%d)"
+          git push

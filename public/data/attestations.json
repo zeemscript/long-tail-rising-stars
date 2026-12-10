@@ -1,0 +1,26 @@
+[
+  {
+    "edition": "2026-12-02",
+    "asOf": "2026-12-02T10:32:12.611Z",
+    "hash": "e555bc5cb5034eed818fe038f06c9746be9e8798e459db4241deebd18a8a6e53",
+    "signature": "5h4t5EZe8ydpkcjDZR2vWaQGkQ5dGZoUBZUHqRqR3Lj4UUKYmGYSqEgtsxMASXSBG9vMZLwg5ND71KHvD4EgFt2W",
+    "slot": 529199734,
+    "cluster": "devnet"
+  },
+  {
+    "edition": "2026-12-04",
+    "asOf": "2026-12-04T00:43:17.097Z",
+    "hash": "9cce3871121cfb2463e7bd4005ed4ea9faeb18fe005d36ed3cdf9c77ee2760c4",
+    "signature": "4PqQfHzgujyK57DtWQWm8BSpic5LUM1dPsqZcJQLgMXTBBwz6d4bbph7yhEjU11nsVn93AhKaYdton354W4GPqrm",
+    "slot": 529207690,
+    "cluster": "devnet"
+  },
+  {
+    "edition": "2026-12-09",
+    "asOf": "2026-12-09T08:36:37.067Z",
+    "hash": "acad4af23895ac17972f4e46bd785663350bee1a2235084c92513fbf001a014c",
+    "signature": "5f31p5oGCCEhXnTEbBmA7kvXTjAhvrnJon5emKx43mXiZCfNST4jsyCDz1XSM3WP5jfeapJRe6MvroF4QmhBdT3t",
+    "slot": 531125327,
+    "cluster": "devnet"
+  }
+]

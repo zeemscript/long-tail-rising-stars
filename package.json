@@ -1,0 +1,35 @@
+{
+  "name": "long-tail-rising-stars",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Spot new Solana tokens that look like past survivors, using CoinGecko onchain data.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "collect": "node src/collect.ts",
+    "enrich": "node src/enrich.ts",
+    "analyze": "node src/analyze.ts",
+    "validate": "node src/score.ts",
+    "publish-data": "node src/publish.ts",
+    "attest": "node src/attest.ts",
+    "verify": "node src/verify.ts",
+    "daily": "npm run collect -- 30 0 && npm run enrich -- 2000 12 9 && npm run publish-data && npm run attest"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.12",
+    "typescript": "^5.9.2"
+  }
+}
