@@ -10,6 +10,6 @@ if git diff --cached --quiet; then
   echo "No changes to publish."
   exit 0
 fi
-git commit -q -m "Daily edition $(date -u +%Y-%m-%d)"
+git commit -q -m "Daily edition $(date -u +%Y-%m-%d)" -m "${COMMIT_TRAILERS:-}"
 git push -q
 echo "Published edition $(date -u +%Y-%m-%d)."
