@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Unbounded, Figtree } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const unbounded = Unbounded({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-unbounded" });
-const figtree = Figtree({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-figtree" });
+// Fonts are bundled (SIL Open Font License) so the build needs no network.
+const unbounded = localFont({ src: "./fonts/unbounded.woff2", weight: "200 900", variable: "--font-unbounded", display: "swap" });
+const figtree = localFont({ src: "./fonts/figtree.woff2", weight: "300 900", variable: "--font-figtree", display: "swap" });
 
 export const metadata: Metadata = {
   title: "Long Tail Rising Stars",
