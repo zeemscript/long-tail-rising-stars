@@ -93,7 +93,7 @@ npm run publish-data        # writes public/data/*.json
 npm run attest              # optional: stamp the edition on Solana devnet (needs a funded devnet keypair)
 ```
 
-`npm run daily` runs the whole daily pipeline. In production it runs every morning from `.github/workflows/daily.yml`, using the `COINGECKO_API_KEY` and `SOLANA_SECRET_KEY` repository secrets.
+`npm run daily` runs the whole daily pipeline. A new edition is published every morning. `.github/workflows/daily.yml` can run the same pipeline on GitHub Actions with the `COINGECKO_API_KEY` and `SOLANA_SECRET_KEY` repository secrets.
 
 ## Project layout
 
