@@ -4,7 +4,7 @@ A daily report on which new Solana tokens had a first day like past survivors.
 
 Every day, hundreds of tokens graduate from pump.fun to a PumpSwap pool, and most stop trading within days. Rising Stars checks each graduate's first 24 hours for four traits that past survivors shared, publishes the handful that show all four, and stamps each day's picks on Solana so they can't be edited after the fact.
 
-**Live site:** _coming soon_
+**Live site:** https://long-tail-rising-stars.onrender.com
 
 ![Daily report](docs/report.png)
 
