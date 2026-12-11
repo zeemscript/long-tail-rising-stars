@@ -11,5 +11,6 @@ if git diff --cached --quiet; then
   exit 0
 fi
 git commit -q -m "Daily edition $(date -u +%Y-%m-%d)" -m "${COMMIT_TRAILERS:-}"
-git push -q
+git pull -q --rebase origin main
+git push -q origin HEAD:main
 echo "Published edition $(date -u +%Y-%m-%d)."
