@@ -86,5 +86,13 @@
     "signature": "4rsXU6Wz5WpvR1n6fbc2mgzw1ATkQByorpMgW9yghgJVbBmRQa6XcJdC9EVkW84YEg7TH4bHGDihpdt4K5AmpURS",
     "slot": 533969229,
     "cluster": "devnet"
+  },
+  {
+    "edition": "2026-12-18",
+    "asOf": "2026-12-18T06:27:42.885Z",
+    "hash": "0330c24e2f648297874da552cbfe5c2529e02001bfba7187013204282d4dc409",
+    "signature": "62LzrrmEA3D7iE5eqbgs17KpVwdG7PQVmMAfXxmoX5KnErBpR4kh2a28QBqNpuQ4J7zRAhZVjCJHUMnZhH8RKiRk",
+    "slot": 534330308,
+    "cluster": "devnet"
   }
 ]
